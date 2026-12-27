@@ -1,0 +1,62 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64 riscv64
+Codename: stable
+Components: main
+Date: Thu, 24 Dec 2026 19:20:37 +0000
+Description: Froxel voxel editor
+Label: Froxel
+Origin: Froxel
+Suite: stable
+MD5Sum:
+ 8e755c8226e150f7742ebea940e84f21              183 Release
+ 975c34157af1a576718d5d1c590cd64c              884 main/binary-amd64/Packages
+ 5070ac89f3f621c2e774c2183dda864f              608 main/binary-amd64/Packages.gz
+ fb9a15acc44c10399cbb851651d9d392              692 main/binary-amd64/Packages.xz
+ 3516a6b5b6aa30ee0026d4b1825f3ae3              885 main/binary-arm64/Packages
+ b7411eab33e324feeaaabc58b9474517              607 main/binary-arm64/Packages.gz
+ 855ead6afb93a27594a15b9350f4a857              688 main/binary-arm64/Packages.xz
+ 44f467fa3123c4f39c3a21799c3d3db3              868 main/binary-riscv64/Packages
+ e0c4f690baee600e63d3be289cbddc22              595 main/binary-riscv64/Packages.gz
+ eafdb63a0f77dd02a0b0f436cfe871c3              680 main/binary-riscv64/Packages.xz
+SHA1:
+ ea635bcd4380980b798147dee8540659b002b09e              183 Release
+ c05b623c733bf6f9fd7af6a9eed08a7c583e00e6              884 main/binary-amd64/Packages
+ 4f92c47ea5c1e4d7839b92b9ca31a5702037db23              608 main/binary-amd64/Packages.gz
+ 8d43f847ec6251dc12630efd37339ddff588fd2c              692 main/binary-amd64/Packages.xz
+ 41e4e0d3072dfc0e5a2193471acc58dda5151fe1              885 main/binary-arm64/Packages
+ 0dc31582c735fd6cd35c8ad877d86f0435c4ee1e              607 main/binary-arm64/Packages.gz
+ 98b81ce739a3e8495e7b83634f27c8d12e3b555b              688 main/binary-arm64/Packages.xz
+ 4de11d8bd567ae8873dfeba5d99f36063b583a98              868 main/binary-riscv64/Packages
+ 4f4d967ca3c883aa2852d9339d226da6de31ea49              595 main/binary-riscv64/Packages.gz
+ 1ea9eb423e1468614293ec16f4654736459ec154              680 main/binary-riscv64/Packages.xz
+SHA256:
+ 95a9e2771bdff0d3fdeb4e8cffe549cf4c6659ac58e3eca801e3b2db2e0e4264              183 Release
+ b3a17562990961c01fe082d00d876ede4260758ad80dc0bfa27e67ba36e4d271              884 main/binary-amd64/Packages
+ 8f747538d4f146a36c5e7a802bb05ff5293dfc38d245532ebf11197a4c7a711e              608 main/binary-amd64/Packages.gz
+ c722bdb718cb423d5bb22de4b6712a41f83f361ea6d0b676b1d25368d0cb03e1              692 main/binary-amd64/Packages.xz
+ 2f9dbf65b11f284bfb298cecf5b9ca332292e0b60d416ebf491ad58e0cb8841c              885 main/binary-arm64/Packages
+ deaee9ff2346307297abc1ba9286e725ffe67c0a1411bdccf03a49309110ef80              607 main/binary-arm64/Packages.gz
+ 45e1a54a44e270f8b1248b14d692f063bd27fb6566b81524a252f99247e3fee0              688 main/binary-arm64/Packages.xz
+ ad6d5f330f81a4fe3d246f950f8334665a1e1d6e637fadae6c85225c4f87cbf4              868 main/binary-riscv64/Packages
+ e71dfc4eb4c983969bb1e2b69cb0a0248d0c050a13040b26045d98bd0aa95293              595 main/binary-riscv64/Packages.gz
+ dc2f71f98ac27a342326b59e56ce6750da62bcfdca3b53836d2178d3f7ab7e1f              680 main/binary-riscv64/Packages.xz
+SHA512:
+ 130b25e340956c7044d0a6a166ab92cb62e78c379b2c7f950d0cf8999a19da98333f0276a53e98a00197338bac720f8caca5e307dd9be092487134de2cf47ed9              183 Release
+ d76fa5735a1b5bfa1c9d828af2ba3800cd1382b18beaa7af56f255318a7e6424415cef98e58854d041468b7f6aa605c249bd5c07c5a6dd6214cb4102c0b3d571              884 main/binary-amd64/Packages
+ af45ee9455eb917e3ac780a6367eb493129af10fa0fab6f5bbcd0aba93e4ae9778a59a7d924d7ec50bcddfef83b9fc94c5acb2f72cf66571dadaf954758cda09              608 main/binary-amd64/Packages.gz
+ d57a60e421ee232c5a39b42e4e9f6b94ad6ecff265390473979cfa63fc06ecafb51034b1405ff371700c2c8eca9a83244cf3065d30a511b2366db722676a3098              692 main/binary-amd64/Packages.xz
+ 6ac615d430df07d4a1b160a758d8aab1e897ac5fa034fa6199da3240b05f2e15da3da7e2c6ed36030a9f58b134d4297f440aa2448f229056fb4d6419b1bb29cc              885 main/binary-arm64/Packages
+ 23141339aa29c810593f91746fff1609be596d692057c64cbce9696e5713e71553bb0c0f2e707285b1a665121121597c63570cad3ee0ce8271107121407c1bb3              607 main/binary-arm64/Packages.gz
+ 48847ab39f1bfac69dfb1aa337de48f0ba9ef03dd3270ad72dbc8054f63717afe94cb03eebac76babb33ba0e65e70c5e0936b45ab03041d2b22190d12bf1b2fa              688 main/binary-arm64/Packages.xz
+ e8ec2510327bef701e8174b83759a28a90f052f8cba4db6378bc734e4f8a63d21e2c0950ee8c51760678591b5d5ea19dfb865acd2831482d19176094620963c3              868 main/binary-riscv64/Packages
+ 40ef4928397d3b61c98635c3c75a7db2b065ad7288ebb9239321d1fcc783e28fcf3ced49d9550106bafbe339ecaf5eeaba2958ab6288ef2b875eb6ce0641ec7f              595 main/binary-riscv64/Packages.gz
+ 49eb057ef6e5260544f6f02ad6b449776aa65e8da309b2ab7ab16bf21a990ecc2fa75656f0a2c302c7b56c1aba8f5829f2f25a37b3116107cb647c79d1a69759              680 main/binary-riscv64/Packages.xz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQRCX1rOvUTvBPD8r2YUwINGHY32XQUCay1whQAKCRAUwINGHY32
+XeceAQC9ggC9XeSFeCL/70fgOJZQk4RXBvYoRtDs4PD5iO0ZJAEAl/CJA+K0LzOs
+QHf833f5BFw9gUhg9uyjmNkJT328NAQ=
+=0kPd
+-----END PGP SIGNATURE-----

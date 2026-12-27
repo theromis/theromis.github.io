@@ -1,0 +1,32 @@
+name: Publish verified Froxel mirror
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  deploy:
+    if: github.repository == 'theromis/theromis.github.io' && github.ref == 'refs/heads/main'
+    environment: github-pages
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Check mirror before deployment
+        run: |
+          set -euo pipefail
+          cd site
+          test -s Froxel/app/index.html
+          test -s Froxel/dists/stable/InRelease
+          find . -type f | LC_ALL=C sort | diff - ../paths.txt
+          sha256sum --strict --check ../SHA256SUMS
+          gpgv --keyring "$PWD/Froxel/froxel.gpg" Froxel/dists/stable/InRelease
+          cp -R Froxel mirror
+          printf '%s\n' '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Froxel</title><main><h1>Froxel</h1><p><a href="/Froxel/app/">Open the editor</a></p><p><a href="/Froxel/">Linux downloads</a></p><p>© 2026 Lonje</p></main></html>' > index.html
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9
+        with:
+          path: site
+      - uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346
