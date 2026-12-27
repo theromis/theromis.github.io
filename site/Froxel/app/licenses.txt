@@ -1,6 +1,6 @@
-Froxel 0.9.0 for the browser, and the software in it.
+Froxel 0.10.0 for the browser, and the software in it.
 
-Its source: https://github.com/theromis/Froxel
+Its source: https://github.com/lonje/froxel
 
 It contains:
 
@@ -168,7 +168,7 @@ It contains:
 The licences follow, each text once under the names it covers.
 
 ------------------------------------------------------------------------
-Froxel 0.9.0
+Froxel 0.10.0
 ------------------------------------------------------------------------
 
 MIT License

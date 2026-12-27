@@ -1,19 +1,19 @@
 Package: froxel
 Architecture: amd64
-Version: 0.9.0
+Version: 0.10.0
 Priority: optional
 Section: graphics
 Maintainer: Froxel <noreply@github.com>
-Installed-Size: 95864
+Installed-Size: 96120
 Depends: libc6 (>= 2.28), libgcc-s1 | libgcc1, libvulkan1, libxkbcommon0, libstdc++6 (>= 6)
 Recommends: libwayland-client0, libxkbcommon-x11-0, libx11-6, xdg-desktop-portal
-Filename: pool/main/f/froxel/froxel-0.9.0-linux-x86_64.deb
-Size: 58084988
-MD5sum: 9848a6925ce3a076785f1d106d5a3eeb
-SHA1: 2e162548fd810a996885a958769ffb5fe07422d2
-SHA256: b995948f1204f032f12ab9a2426837ecb0a20a0f9b785d0bee44d7f0176773dd
-SHA512: a3801bfb8dbcd3ab7b46c44bd22c4c1df6f631aa13a6201ee9a650d459d5e4164303dcfc9fa46a10550ebadc5529da42510030c64fc838918fa562a14209db07
-Homepage: https://github.com/theromis/Froxel
+Filename: pool/main/f/froxel/froxel-0.10.0-linux-x86_64.deb
+Size: 58163388
+MD5sum: 29bbc5794a03330c7be836e81b4681bf
+SHA1: 89473d77a2adc6eed066499a2872426a5dfa7b97
+SHA256: 019004d3f5a045a6bf521544e2aa990cb407f9f4c7aba2f54ac48b1406baa1a8
+SHA512: 62b81c272ed7489b426fe261cfeff7e5c060921ddaa7765067852269da24fdff47487ae17e11fe77690e770be2602dc07b96684daa9e9f32db9d7b0d6c96e9d0
+Homepage: https://github.com/lonje/froxel
 Description: Voxel editor
  A voxel editor in the spirit of MagicaVoxel, with a wgpu viewport,
  a path tracer and an MCP server for automation.
