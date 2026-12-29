@@ -1,14 +1,14 @@
-import { download, guard, languages, load, localTime, pick, query, stopped, store, title } from './snippets/froxel-237d4c4b44566448/web/page.js';
-import * as import1 from "./snippets/froxel-237d4c4b44566448/web/page.js"
-import * as import2 from "./snippets/froxel-237d4c4b44566448/web/page.js"
-import * as import3 from "./snippets/froxel-237d4c4b44566448/web/page.js"
-import * as import4 from "./snippets/froxel-237d4c4b44566448/web/page.js"
-import * as import5 from "./snippets/froxel-237d4c4b44566448/web/page.js"
-import * as import6 from "./snippets/froxel-237d4c4b44566448/web/page.js"
-import * as import7 from "./snippets/froxel-237d4c4b44566448/web/page.js"
-import * as import8 from "./snippets/froxel-237d4c4b44566448/web/page.js"
-import * as import9 from "./snippets/froxel-237d4c4b44566448/web/page.js"
-import * as import10 from "./snippets/froxel-237d4c4b44566448/web/page.js"
+import { download, guard, languages, load, localTime, pick, query, stopped, store, title } from './snippets/froxel-4c22ee461f1f0b5c/web/page.js';
+import * as import1 from "./snippets/froxel-4c22ee461f1f0b5c/web/page.js"
+import * as import2 from "./snippets/froxel-4c22ee461f1f0b5c/web/page.js"
+import * as import3 from "./snippets/froxel-4c22ee461f1f0b5c/web/page.js"
+import * as import4 from "./snippets/froxel-4c22ee461f1f0b5c/web/page.js"
+import * as import5 from "./snippets/froxel-4c22ee461f1f0b5c/web/page.js"
+import * as import6 from "./snippets/froxel-4c22ee461f1f0b5c/web/page.js"
+import * as import7 from "./snippets/froxel-4c22ee461f1f0b5c/web/page.js"
+import * as import8 from "./snippets/froxel-4c22ee461f1f0b5c/web/page.js"
+import * as import9 from "./snippets/froxel-4c22ee461f1f0b5c/web/page.js"
+import * as import10 from "./snippets/froxel-4c22ee461f1f0b5c/web/page.js"
 
 function __wbg_get_imports() {
     const import0 = {
@@ -666,7 +666,7 @@ function __wbg_get_imports() {
             const ret = arg0.document;
             return isLikeNone(ret) ? 0 : addToExternrefTable0(ret);
         },
-        __wbg_download_acd95e1eb7047fc9: function(arg0, arg1, arg2) {
+        __wbg_download_33ee495849eb185e: function(arg0, arg1, arg2) {
             download(getStringFromWasm0(arg0, arg1), arg2);
         },
         __wbg_drawArraysInstancedANGLE_b76512b5abba6668: function(arg0, arg1, arg2, arg3, arg4) {
@@ -1004,7 +1004,7 @@ function __wbg_get_imports() {
             const ret = arg0.gpu;
             return ret;
         },
-        __wbg_guard_1b681e9fc5d53147: function(arg0) {
+        __wbg_guard_1484d2fc4598bf7d: function(arg0) {
             guard(arg0 !== 0);
         },
         __wbg_hash_c4083658cccb641b: function() { return handleError(function (arg0, arg1) {
@@ -1263,7 +1263,7 @@ function __wbg_get_imports() {
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_languages_6d4e6d0f8002da08: function(arg0) {
+        __wbg_languages_b25aded0a4f79621: function(arg0) {
             const ret = languages();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
@@ -1308,7 +1308,7 @@ function __wbg_get_imports() {
         __wbg_linkProgram_acdc299c43d734a0: function(arg0, arg1) {
             arg0.linkProgram(arg1);
         },
-        __wbg_load_df91af97e66e18db: function() { return handleError(function (arg0, arg1) {
+        __wbg_load_22878641b1085f95: function() { return handleError(function (arg0, arg1) {
             const ret = load(getStringFromWasm0(arg0, arg1));
             return ret;
         }, arguments); },
@@ -1316,7 +1316,7 @@ function __wbg_get_imports() {
             const ret = arg0.localStorage;
             return isLikeNone(ret) ? 0 : addToExternrefTable0(ret);
         }, arguments); },
-        __wbg_localTime_98e4b092b7ed44ad: function(arg0, arg1) {
+        __wbg_localTime_9d80d05eb5d5c0c1: function(arg0, arg1) {
             const ret = localTime(arg1);
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
@@ -1610,7 +1610,7 @@ function __wbg_get_imports() {
             const ret = arg0.performance;
             return isLikeNone(ret) ? 0 : addToExternrefTable0(ret);
         },
-        __wbg_pick_a2734b5ccd8abf66: function(arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8) {
+        __wbg_pick_f6811ad42219d840: function(arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8) {
             pick(getStringFromWasm0(arg0, arg1), arg2 !== 0, getStringFromWasm0(arg3, arg4), getStringFromWasm0(arg5, arg6), arg7, arg8);
         },
         __wbg_pixelStorei_af18e636b3e7b725: function(arg0, arg1, arg2) {
@@ -1667,7 +1667,7 @@ function __wbg_get_imports() {
             const ret = arg0.querySelector(getStringFromWasm0(arg1, arg2));
             return isLikeNone(ret) ? 0 : addToExternrefTable0(ret);
         }, arguments); },
-        __wbg_query_cf5ba62e3ce2da9b: function(arg0) {
+        __wbg_query_7b4560480a4b6cb6: function(arg0) {
             const ret = query();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
@@ -2486,10 +2486,10 @@ function __wbg_get_imports() {
         __wbg_stopPropagation_effafbc3bc773f1c: function(arg0) {
             arg0.stopPropagation();
         },
-        __wbg_stopped_0b020c992ca0ffe7: function(arg0, arg1) {
+        __wbg_stopped_4fb7c3ce67cd6521: function(arg0, arg1) {
             stopped(getStringFromWasm0(arg0, arg1));
         },
-        __wbg_store_1df7145a8c2279bf: function(arg0, arg1, arg2, arg3, arg4) {
+        __wbg_store_54f04752742ee3d3: function(arg0, arg1, arg2, arg3, arg4) {
             store(getStringFromWasm0(arg0, arg1), arg2, arg3, arg4);
         },
         __wbg_style_4bce24230e493a7c: function(arg0) {
@@ -2595,7 +2595,7 @@ function __wbg_get_imports() {
             const ret = arg0.then(arg1);
             return ret;
         },
-        __wbg_title_a84f1b4b61da1553: function(arg0, arg1) {
+        __wbg_title_5aff33fed95163cf: function(arg0, arg1) {
             title(getStringFromWasm0(arg0, arg1));
         },
         __wbg_top_ff4627294d2cdeb8: function(arg0) {
@@ -2914,17 +2914,17 @@ function __wbg_get_imports() {
     };
     return {
         __proto__: null,
-        "./froxel-0_10_3_bg.js": import0,
-        "./snippets/froxel-237d4c4b44566448/web/page.js": import1,
-        "./snippets/froxel-237d4c4b44566448/web/page.js": import2,
-        "./snippets/froxel-237d4c4b44566448/web/page.js": import3,
-        "./snippets/froxel-237d4c4b44566448/web/page.js": import4,
-        "./snippets/froxel-237d4c4b44566448/web/page.js": import5,
-        "./snippets/froxel-237d4c4b44566448/web/page.js": import6,
-        "./snippets/froxel-237d4c4b44566448/web/page.js": import7,
-        "./snippets/froxel-237d4c4b44566448/web/page.js": import8,
-        "./snippets/froxel-237d4c4b44566448/web/page.js": import9,
-        "./snippets/froxel-237d4c4b44566448/web/page.js": import10,
+        "./froxel-0_10_4_bg.js": import0,
+        "./snippets/froxel-4c22ee461f1f0b5c/web/page.js": import1,
+        "./snippets/froxel-4c22ee461f1f0b5c/web/page.js": import2,
+        "./snippets/froxel-4c22ee461f1f0b5c/web/page.js": import3,
+        "./snippets/froxel-4c22ee461f1f0b5c/web/page.js": import4,
+        "./snippets/froxel-4c22ee461f1f0b5c/web/page.js": import5,
+        "./snippets/froxel-4c22ee461f1f0b5c/web/page.js": import6,
+        "./snippets/froxel-4c22ee461f1f0b5c/web/page.js": import7,
+        "./snippets/froxel-4c22ee461f1f0b5c/web/page.js": import8,
+        "./snippets/froxel-4c22ee461f1f0b5c/web/page.js": import9,
+        "./snippets/froxel-4c22ee461f1f0b5c/web/page.js": import10,
     };
 }
 
