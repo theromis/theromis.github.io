@@ -1,4 +1,4 @@
-Froxel 0.10.4 for the browser, and the software in it.
+Froxel 0.10.6 for the browser, and the software in it.
 
 Its source: https://github.com/lonje/froxel
 
@@ -168,7 +168,7 @@ It contains:
 The licences follow, each text once under the names it covers.
 
 ------------------------------------------------------------------------
-Froxel 0.10.4
+Froxel 0.10.6
 ------------------------------------------------------------------------
 
 MIT License
