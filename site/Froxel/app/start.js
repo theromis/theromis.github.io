@@ -4,9 +4,9 @@
 (async () => {
   // The build's files. The version is in their names, so a script and a
   // program of two versions never meet in a cache.
-  const NAME = "froxel-0_10_6";
+  const NAME = "froxel-0_10_7";
   // The program's bytes. The header has the compressed size.
-  const SIZE = Number("22179496");
+  const SIZE = Number("22183004");
 
   const progress = document.getElementById("progress");
   document

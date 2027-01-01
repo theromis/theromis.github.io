@@ -1,6 +1,6 @@
 ./Froxel/app/favicon.ico
-./Froxel/app/froxel-0_10_6.js
-./Froxel/app/froxel-0_10_6_bg.wasm
+./Froxel/app/froxel-0_10_7.js
+./Froxel/app/froxel-0_10_7_bg.wasm
 ./Froxel/app/froxel.css
 ./Froxel/app/froxel.webmanifest
 ./Froxel/app/icon-192.png
@@ -8,7 +8,7 @@
 ./Froxel/app/icon-opaque-512.png
 ./Froxel/app/index.html
 ./Froxel/app/licenses.txt
-./Froxel/app/snippets/froxel-7e587ad5baf6f37f/web/page.js
+./Froxel/app/snippets/froxel-6e8b72a0e800ebbf/web/page.js
 ./Froxel/app/start.js
 ./Froxel/dists/stable/InRelease
 ./Froxel/dists/stable/Release
@@ -25,6 +25,6 @@
 ./Froxel/froxel.asc
 ./Froxel/froxel.gpg
 ./Froxel/index.html
-./Froxel/pool/main/f/froxel/froxel-0.10.6-linux-aarch64.deb
-./Froxel/pool/main/f/froxel/froxel-0.10.6-linux-riscv64.deb
-./Froxel/pool/main/f/froxel/froxel-0.10.6-linux-x86_64.deb
+./Froxel/pool/main/f/froxel/froxel-0.10.7-linux-aarch64.deb
+./Froxel/pool/main/f/froxel/froxel-0.10.7-linux-riscv64.deb
+./Froxel/pool/main/f/froxel/froxel-0.10.7-linux-x86_64.deb
